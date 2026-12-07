@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action http://127.0.0.1:*; base-uri 'none'; frame-ancestors 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>PinPoint QA secure entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>PinPoint QA</h1>
+    <form id="f" method="POST">
+      <label for="secret" id="secret-label">Secret</label>
+      <input type="password" id="secret" name="secret" autocomplete="off" autocapitalize="off" spellcheck="false" required aria-describedby="secret-help">
+      <p id="secret-help">Your value goes only to the PinPoint QA bot on this computer. Nothing is saved here.</p>
+      <button type="submit">Submit securely</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
